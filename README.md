@@ -24,17 +24,15 @@ This project is a **proof of concept** designed for fresher-level roles to demon
 - **Tools:** Bash commands, Git, GitHub
 
 ---
-
 ## 📂 Project Structure
 mini_noc/
-├── ping_monitor.py # Checks server availability using ping
-├── log_monitor.py # Parses system logs for ERROR and WARNING
-├── mini_noc.py # Main script that runs continuous monitoring
-├── system.log # Simulated system log file
-├── monitor.log # Central log file storing all events
-
-
+├── ping_monitor.py     # Checks server availability using ping
+├── log_monitor.py      # Parses system logs for ERROR and WARNING
+├── mini_noc.py         # Main script that runs continuous monitoring
+├── system.log          # Simulated system log file
+├── monitor.log         # Central log file storing all events
 ---
+
 
 ## ⚙️ How It Works
 1. **Server Monitoring**
