@@ -25,12 +25,8 @@ This project is a **proof of concept** designed for fresher-level roles to demon
 
 ---
 ## 📂 Project Structure
-mini_noc/
-├── ping_monitor.py     # Checks server availability using ping
-├── log_monitor.py      # Parses system logs for ERROR and WARNING
-├── mini_noc.py         # Main script that runs continuous monitoring
-├── system.log          # Simulated system log file
-├── monitor.log         # Central log file storing all events
+mini_noc/ ├── ping_monitor.py # Checks server availability using ping ├── log_monitor.py # Parses system logs for ERROR and WARNING ├── mini_noc.py # Main script that runs continuous monitoring ├── system.log # Simulated system log file ├── monitor.log # Central log file storing all events
+
 ---
 
 
